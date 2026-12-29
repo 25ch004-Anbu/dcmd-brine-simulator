@@ -1,0 +1,11 @@
+{
+  "project_id": "G-05",
+  "data_origin": "deterministic_heat_mass_transfer",
+  "at_70C": {
+    "flux_LMH": 11.362454707624087,
+    "TPC": 0.649804950997036,
+    "T_fm_C": 62.12061139743331,
+    "T_pm_C": 32.87938860256669,
+    "LEP_kPa": 212.74471457384257
+  }
+}
